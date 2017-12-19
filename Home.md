@@ -1,1 +1,1 @@
-Welcome to the e-XMR wiki!
+Welcome to the eXMR Monero wiki!
