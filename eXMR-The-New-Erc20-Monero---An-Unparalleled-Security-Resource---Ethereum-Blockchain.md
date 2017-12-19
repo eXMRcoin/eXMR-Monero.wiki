@@ -29,7 +29,8 @@ EXMR comes in handy in solving the three basic problem of cryptocurrency market 
 • Cost of transaction fees
 • Privacy of each transaction
 
-EXMR Specs.JPG
+![](https://exmr.io/wp-content/uploads/2014/11/exmrvsxmr-1038x865.png)
+
 
 EXMR has the new cryptographic tool ‘zk – SNARKS’ which by its addition in the Ethereum network is providing privacy to the platform.
 
