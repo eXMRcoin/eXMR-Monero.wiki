@@ -1,4 +1,4 @@
-**Welcome to the e-XMR wiki!**
+<justify>**Welcome to the e-XMR wiki!**
 
 **What is eXMR Monero?**
 
@@ -40,3 +40,4 @@ By 2019 and EXMR will be self-sustainable and will grow on its own.
 
 Official Website:
 https://exmr.io
+</justify>
