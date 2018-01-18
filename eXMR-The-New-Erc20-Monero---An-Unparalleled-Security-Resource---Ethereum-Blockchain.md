@@ -1,5 +1,6 @@
-Welcome to the e-XMR wiki!
-What is eXMR Monero?
+**Welcome to the e-XMR wiki!**
+
+**What is eXMR Monero?**
 
 eXMR is a security protocol that adds privacy to the Ethereum coin while still keeping intact the benefits of ethereum network . It basically integrates monero blockchain to the ethereum network thus giving the user the needed privacy and not interfering with the Ethereum coin per se. It instigates the beginning of super privacy era in the kingdom of Ethereum. eXMR is made possible due to the new upgrades in the Ethereum platform thus adding privacy to the previous low security versions.
 
